@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="880" height="260" role="img" aria-label="Arquitetura de trabalho">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0F0E"/>
+      <stop offset="100%" stop-color="#111917"/>
+    </linearGradient>
+    <linearGradient id="plinha" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#60A5FA" stop-opacity="0.60"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="pglow" cx="92%" cy="8%" r="58%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.17"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pglow2" cx="4%" cy="100%" r="55%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.17"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="258" rx="16" fill="url(#pbg)" stroke="#1F2E2B" stroke-width="1"/>
+  <rect x="1" y="1" width="878" height="258" rx="16" fill="url(#pglow)"/>
+  <rect x="1" y="1" width="878" height="258" rx="16" fill="url(#pglow2)"/>
+  <rect x="24" y="1" width="440" height="2" rx="1" fill="url(#plinha)"/>
+
+  <circle cx="38" cy="32" r="3.5" fill="#34D399"/>
+  <text x="50" y="36" fill="#F0FDF9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.1">ENGENHARIA BACK-END &amp; APLICAÇÕES WEB</text>
+  <g transform="translate(32, 48)">
+    <rect width="152" height="64" rx="10" fill="#131D1B" stroke="#233632" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#34D399" opacity="0.92"/>
+    <text x="13" y="25" fill="#34D399" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">01 · MODELAGEM</text>
+    <text x="13" y="45" fill="#F0FDF9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="500">Domínio &amp; Banco SQL</text>
+  </g>
+  <line x1="186" y1="80" x2="195" y2="80" stroke="#5A766F" stroke-width="1.4"/><polyline points="192,77 195,80 192,83" fill="none" stroke="#5A766F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(198, 48)">
+    <rect width="152" height="64" rx="10" fill="#131D1B" stroke="#233632" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#34D399" opacity="0.92"/>
+    <text x="13" y="25" fill="#34D399" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">02 · API &amp; REGRAS</text>
+    <text x="13" y="45" fill="#F0FDF9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="500">Java · TypeScript</text>
+  </g>
+  <line x1="352" y1="80" x2="361" y2="80" stroke="#5A766F" stroke-width="1.4"/><polyline points="358,77 361,80 358,83" fill="none" stroke="#5A766F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(364, 48)">
+    <rect width="152" height="64" rx="10" fill="#131D1B" stroke="#233632" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#34D399" opacity="0.92"/>
+    <text x="13" y="25" fill="#34D399" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">03 · SEGURANÇA</text>
+    <text x="13" y="45" fill="#F0FDF9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="500">Auth &amp; Validação</text>
+  </g>
+  <line x1="518" y1="80" x2="527" y2="80" stroke="#5A766F" stroke-width="1.4"/><polyline points="524,77 527,80 524,83" fill="none" stroke="#5A766F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(530, 48)">
+    <rect width="152" height="64" rx="10" fill="#131D1B" stroke="#233632" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#34D399" opacity="0.92"/>
+    <text x="13" y="25" fill="#34D399" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">04 · QUALIDADE</text>
+    <text x="13" y="45" fill="#F0FDF9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="500">Testes Unit. &amp; E2E</text>
+  </g>
+  <line x1="684" y1="80" x2="693" y2="80" stroke="#5A766F" stroke-width="1.4"/><polyline points="690,77 693,80 690,83" fill="none" stroke="#5A766F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(696, 48)">
+    <rect width="152" height="64" rx="10" fill="#131D1B" stroke="#233632" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#34D399" opacity="0.92"/>
+    <text x="13" y="25" fill="#34D399" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">05 · DEPLOY</text>
+    <text x="13" y="45" fill="#F0FDF9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="500">Docker, Git &amp; Cloud</text>
+  </g>
+  <line x1="32" y1="134" x2="848" y2="134" stroke="#1F2E2B" stroke-width="1"/>
+  <circle cx="38" cy="156" r="3.5" fill="#60A5FA"/>
+  <text x="50" y="160" fill="#F0FDF9" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.1">PIPELINE DE DADOS, ETL &amp; AUTOMAÇÃO</text>
+  <g transform="translate(32, 172)">
+    <rect width="152" height="64" rx="10" fill="#131D1B" stroke="#233632" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#60A5FA" opacity="0.92"/>
+    <text x="13" y="25" fill="#60A5FA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">01 · EXTRAÇÃO</text>
+    <text x="13" y="45" fill="#F0FDF9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="500">APIs &amp; Origens</text>
+  </g>
+  <line x1="186" y1="204" x2="195" y2="204" stroke="#5A766F" stroke-width="1.4"/><polyline points="192,201 195,204 192,207" fill="none" stroke="#5A766F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(198, 172)">
+    <rect width="152" height="64" rx="10" fill="#131D1B" stroke="#233632" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#60A5FA" opacity="0.92"/>
+    <text x="13" y="25" fill="#60A5FA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">02 · RELEVÂNCIA</text>
+    <text x="13" y="45" fill="#F0FDF9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="500">Regras &amp; Limpeza</text>
+  </g>
+  <line x1="352" y1="204" x2="361" y2="204" stroke="#5A766F" stroke-width="1.4"/><polyline points="358,201 361,204 358,207" fill="none" stroke="#5A766F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(364, 172)">
+    <rect width="152" height="64" rx="10" fill="#131D1B" stroke="#233632" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#60A5FA" opacity="0.92"/>
+    <text x="13" y="25" fill="#60A5FA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">03 · TRANSFORMAÇÃO</text>
+    <text x="13" y="45" fill="#F0FDF9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="500">Python · BODS · PDI</text>
+  </g>
+  <line x1="518" y1="204" x2="527" y2="204" stroke="#5A766F" stroke-width="1.4"/><polyline points="524,201 527,204 524,207" fill="none" stroke="#5A766F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(530, 172)">
+    <rect width="152" height="64" rx="10" fill="#131D1B" stroke="#233632" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#60A5FA" opacity="0.92"/>
+    <text x="13" y="25" fill="#60A5FA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">04 · VALIDAÇÃO</text>
+    <text x="13" y="45" fill="#F0FDF9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="500">Integridade &amp; SQL</text>
+  </g>
+  <line x1="684" y1="204" x2="693" y2="204" stroke="#5A766F" stroke-width="1.4"/><polyline points="690,201 693,204 690,207" fill="none" stroke="#5A766F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(696, 172)">
+    <rect width="152" height="64" rx="10" fill="#131D1B" stroke="#233632" stroke-width="1"/>
+    <rect width="3" height="64" rx="1.5" fill="#60A5FA" opacity="0.92"/>
+    <text x="13" y="25" fill="#60A5FA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">05 · ENTREGA</text>
+    <text x="13" y="45" fill="#F0FDF9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="500">Carga &amp; Checagem</text>
+  </g>
+</svg>

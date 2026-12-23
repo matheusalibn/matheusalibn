@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 192" width="436" height="192" role="img" aria-label="APIs REST &amp; Arquitetura">
+  <defs>
+    <linearGradient id="f0bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0F0E"/>
+      <stop offset="100%" stop-color="#111917"/>
+    </linearGradient>
+    <linearGradient id="f0linha" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#60A5FA" stop-opacity="0.60"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="f0glow" cx="92%" cy="8%" r="58%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.17"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="f0glow2" cx="4%" cy="100%" r="55%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.17"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="434" height="190" rx="16" fill="url(#f0bg)" stroke="#1F2E2B" stroke-width="1"/>
+  <rect x="1" y="1" width="434" height="190" rx="16" fill="url(#f0glow)"/>
+  <rect x="1" y="1" width="434" height="190" rx="16" fill="url(#f0glow2)"/>
+  <rect x="24" y="1" width="220" height="2" rx="1" fill="url(#f0linha)"/>
+
+  <text x="24" y="38" fill="#34D399" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">01 · BACK-END</text>
+  <text x="24" y="64" fill="#F0FDF9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="-0.2">APIs REST &amp; Arquitetura</text>
+  <text x="24" y="88" fill="#96AEA8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.2">Construção de serviços back-end estruturados, modelagem de</text>
+  <text x="24" y="106" fill="#96AEA8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.2">domínio, autenticação segura, regras de negócio e integração</text>
+  <text x="24" y="124" fill="#96AEA8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.2">com bancos relacionais.</text>
+  <g transform="translate(24, 152)">
+    <rect width="45" height="23" rx="11.5" fill="#162320" stroke="#263B36" stroke-width="1"/>
+    <text x="22.5" y="15.5" text-anchor="middle" fill="#34D399" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">Java</text>
+  </g>
+  <g transform="translate(76, 152)">
+    <rect width="90" height="23" rx="11.5" fill="#162320" stroke="#263B36" stroke-width="1"/>
+    <text x="45.0" y="15.5" text-anchor="middle" fill="#34D399" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">Spring Boot</text>
+  </g>
+  <g transform="translate(173, 152)">
+    <rect width="84" height="23" rx="11.5" fill="#162320" stroke="#263B36" stroke-width="1"/>
+    <text x="42.0" y="15.5" text-anchor="middle" fill="#34D399" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">TypeScript</text>
+  </g>
+  <g transform="translate(264, 152)">
+    <rect width="64" height="23" rx="11.5" fill="#162320" stroke="#263B36" stroke-width="1"/>
+    <text x="32.0" y="15.5" text-anchor="middle" fill="#34D399" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">Node.js</text>
+  </g>
+  <g transform="translate(335, 152)">
+    <rect width="45" height="23" rx="11.5" fill="#162320" stroke="#263B36" stroke-width="1"/>
+    <text x="22.5" y="15.5" text-anchor="middle" fill="#34D399" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600">.NET</text>
+  </g>
+</svg>
